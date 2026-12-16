@@ -1,0 +1,9 @@
+data_id,data_type,classification,owner_role,storage_rule,sharing_rule,review_date
+DC-001,Public website content (sample),Public,Marketing Lead,Public web server,Anyone may share,2027-01-15
+DC-002,Internal procedure documents (sample),Internal,Operations Manager,Shared drive - staff only,Staff only - do not forward outside,2027-01-15
+DC-003,Customer contact list (sample),Confidential,Sales Manager,CRM with role access,Need-to-know only - no personal email,2026-12-01
+DC-004,Staff salary bands (sample),Confidential,HR Manager,HR system with role access,HR and named managers only,2027-02-01
+DC-005,Bank account details (sample),Restricted,Finance Manager,Encrypted finance system,Named finance staff only - never by email,2026-11-20
+DC-006,Admin passwords (sample),Restricted,IT Manager,Password manager vault,Named admins only - never written down,2027-01-01
+DC-007,Meeting notes (sample),Internal,,Shared drive - staff only,Staff only,2026-10-01
+DC-008,Supplier contracts (sample),Confidential,Procurement Lead,Document system with role access,,2027-03-01
